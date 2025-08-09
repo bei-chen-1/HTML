@@ -1,0 +1,55 @@
+﻿<!---
+一、盒子模型的概念
+	1、在网页布局过程中，为了合理地组织网页中的各元素，研究人员总结出一套完整有效的原则和规范，即盒子模型。
+	2、在盒子模型中，所有的网页元素都可以被看作一个盒子，它们在网页中占据一定的空间，在盒子内部可以放置内容，这些盒子会相互影响。开发人员通过设置盒子内部的属性和盒子之间的
+	关系，从而实现整个网页的布局排版。盒子模型通过<div>…</div>标签进行网页布局。
+	3、在CSS3中，一个独立的盒子模型由content(内容)、border(边框)、padding(内边距)和margin(外边距)组成
+	4、border-style:上边框[右边框 下边框 左边框] solid(单实线) dashed(虚线) dotted(点线) double(双实线)
+	5、border-style（边框样式）
+	6、border-color（边框颜色）
+	7、border-width（边框宽度）
+	8、border-radius（边框圆角）
+	9、box-shadow（盒子阴影）
+	10、border-image（边框图片）
+	11、border-image-source（边框图片源）
+	12、border-image-slice（边框图片的切片）
+	13、border-image-repeat（边框图片的平铺方式）
+	14、border-image-width（边框图片的宽度）
+	15、border-image-outset（边框图片的偏移量）
+	16、border-image-repeat（边框图片的平铺方式）
+	17、border-image-slice（边框图片的切片）
+	18、border-image-outset（边框图片的偏移量）
+	19、border-top-stype(上边框样式)
+	20、border-bottom-type(下边框样式)
+	21、border-left-stype(左边框样式)
+	22、border-right-stype(右边框样式)
+	23、必须按照“上、右、下、左”的顺时针顺序设置，若省略部分边的设置，则采用值复制的原则，即设置一个值表示“四条边”。
+		设置两个值表示“上、下/左、右”，
+		设置三个值表示“上/左、    
+		设置四个值表示“上/右/下/左”。该原则同时适用于盒子模型的其他属性。
+-->
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>边框样式的设置</title>
+		<style type="text/css">
+			#box1{
+				border-style:double;  /*四条边框都为双实线*/
+			}
+			#box2{
+				border-style:solid dashed; /*上、下边框单实线，左、右边框为虚线*/
+			}
+			#box3{
+				border-style:solid dashed dotted; /*上边框单实线，左、右边框为虚线，下边框为点线*/
+			}
+		</style>
+	</head>
+	<body>
+		<div id="box1">设置四条边的边框样式为双实线</div>
+		<p></p>
+		<div id="box2">设置上、下边框样式为单实线，左、右边框样式为虚线</div>
+		<p></p>
+		<div id="box3">设置上边框样式为单实线，左、右边框样式为虚线，下边框样式为点线</div>
+	</body>
+</html>

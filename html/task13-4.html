@@ -1,0 +1,38 @@
+<!-- 
+1、在径向渐变中，起始颜色会从一个中心点开始，按照椭圆形或圆形进行扩张渐变。其语法规则为:
+background-image:radial-gradient(渐变形状圆心位置,颜色值1起始位置,颜色值2起始位置,,颜色值n起始位置);
+
+
+2、.渐变形状:定义径向渐变的形状，取值可以是定义水平和垂直半径的像素值或百分比，
+例如，“20px 30px”表示一个水平半径为20px，垂直半径为30px的椭圆形;取值也可以是相应的关键词，如circle(圆形)和ellipse(椭圆形)。
+
+3、·圆心位置:定义元素渐变的中心位置，“atcenter”用于设置中间为径向渐变的圆心位置;
+“at left right”用于设置左边/右边为径向渐变的圆心横坐标值;
+“attop/bottom”用于设置顶部/底部为径向渐变的圆心纵坐标值;
+“at像素值/百分比”用于定义径向渐变的圆心水平和垂直坐标。
+起始位置:用于设置颜色边界，颜色值为边界的颜色，起始位置为该边界的位置，起始位置的值为像素值或百分比，
+若百分比小于0或大于100%，则表示该边界位于可视区域外。两个颜色值的起始位置之间的区域为颜色过渡区。
+-->
+
+<!doctype html>                                            <!--定义文档类型--> 
+<html>              
+    <head>                                                <!--定义文档头部-->
+        <meta charset="utf-8">
+        <title>径向渐变</title>
+        <style type="text/css">
+        div{
+            width:200px;
+            height:200px;
+            margin:10px auto;
+            border:1px solid #000;
+            /* background-image:radial-gradient(circle at center,#F00 20%,#0F0 60%,#00F 80%); */
+            /* background-image:radial-gradient(ellipse at left,#F00 20%,#0F0 60%,#00F 80%); */
+            background-image:radial-gradient(100px 150px at center,#F00 10%,#0F0 40%,#00F 80%);       
+        }	
+        </style>
+    </head>
+
+    <body>
+        <div></div>
+    </body>
+</html>

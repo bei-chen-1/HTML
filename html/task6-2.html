@@ -1,0 +1,38 @@
+<!--
+<head> 
+    <style type="text/css">
+        选择器{
+            属性1:值1;
+            属性2:值2;
+        }
+    </style>
+</head>
+
+2、内嵌式样式一般定义在<head>...</head> 标签内，<title>..</title>标签后。
+3、内嵌式样式仅限于本文档使用，因此当一个网站包含多张网页时，内嵌式样式无法体现CSS代码的重用优势，而使用链接式样式更合适。
+-->
+<!DOCTYPE html>                                                                             
+<html>  
+    <head>                                                                           <!-- 头部标签 -->
+        <meta charset="UTF-8">                                                       <!-- 编码格式 -->
+        <title>内嵌式样式的使用</title>                                                <!-- 标题 -->
+        <!-- 声明一个内嵌CSS样式表 type="text/css"：指定内容类型为CSS -->
+        <style type="text/css">                                                       /*样式表*/                                                    
+            h1{
+                font-style: italic;                                                   /*字体样式（斜体）*/
+                color: #00F;                                                        /*字体颜色（红色）*/
+                text-decoration: underline;                                           /*字体下划线*/
+            }
+            p{
+                font-size: 36px;                                                      /*字体大小*/
+                color: #F00;                                                        /*字体颜色（红色）*/
+                font-weight: bold;                                                    /*字体加粗*/
+                background-color: #00F;                                             /*背景颜色（蓝色）*/
+            }
+        </style>    
+    </head>
+    <body>
+        <h1>用于内嵌式样式的修改&lt;h1&gt;标签的样式</h1>                               <!-- 标题1 -->
+        <p>内嵌式样式仅限于本文档使用</p>                                               <!-- 段落 -->
+    </body>
+</html>

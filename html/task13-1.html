@@ -1,0 +1,39 @@
+<!-- 
+一、阴影与渐变属性 
+
+1、在css3中，阴影属性box-shadow，可以设置多个阴影，语法规则：
+box-shadow:像素1 像素2 像素3 像素4 颜色值 阴影类型; 
+
+2、box-shadow参数含义：
+像素值1	    必须。阴影的水平偏移量。正值阴影在右，负值阴影在左	
+像素值2	    必须。阴影的垂直偏移量。正值阴影在下，负值阴影在上	
+像素值3	    可选。阴影的模糊半径。只能为正值。值越大，阴影越模糊	
+像素值4	    可选。阴影的扩展半径。正值阴影扩大，负值阴影缩小	
+颜色值	    可选。阴影的颜色	
+阴影类型	可选。外阴影(outset)或内阴影(inset)	
+-->
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>box-shadow属性</title>
+        <style type="text/css">
+        div{
+            width:200px;
+            height:200px;
+            margin:10px auto;
+            border:1px solid #000;}
+        #box{
+            /*单阴影效果*/
+            box-shadow:10px 5px 10px 2px #999;
+
+            /*多重阴影效果*/
+            /*box-shadow:10px 5px 10px 2px #999,5px 5px 10px 2px #999 inset;*/
+            /*水平阴影位置，垂直阴影位置，阴影模糊半径，阴影扩展半径，阴影的颜色;*/
+        }
+        </style>
+    </head>
+    <body>
+        <div id="box"></div>
+    </body>
+</html>

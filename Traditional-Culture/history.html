@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>书法历史 - 墨韵</title>
+    <meta name="description" content="探索中国书法艺术的发展历程，了解不同时期的书法特点和著名书法家。">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 历史页面特定样式 */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #c41230;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 30px;
+            position: relative;
+            margin-bottom: 40px;
+            width: 50%;
+        }
+
+        .timeline-item:nth-child(even) {
+            align-self: flex-end;
+            justify-content: flex-start;
+            padding-left: 30px;
+            padding-right: 0;
+            margin-left: 50%;
+        }
+
+        .timeline-content {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+            width: 100%;
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            right: -10px;
+            top: 20px;
+            width: 20px;
+            height: 20px;
+            background: #c41230;
+            border-radius: 50%;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::before {
+            right: auto;
+            left: -10px;
+        }
+
+        .dynasty-section {
+            margin-bottom: 60px;
+            padding: 30px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .calligrapher-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .calligrapher-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .calligrapher-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .calligrapher-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .calligrapher-info {
+            padding: 20px;
+        }
+
+        .font-evolution {
+            display: flex;
+            overflow-x: auto;
+            padding: 20px 0;
+            margin: 30px 0;
+        }
+
+        .font-item {
+            flex: 0 0 auto;
+            margin-right: 30px;
+            text-align: center;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .font-item img {
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">
+                <img src="images/logo5.png" alt="墨韵logo" class="logo-img">
+                <span class="logo-text">墨韵</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="history.html">书法历史</a></li>
+                <li><a href="gallery.html">作品欣赏</a></li>
+                <li><a href="resources.html">学习资源</a></li>
+                <li><a href="register.html">注册/登录</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">中国书法发展史</h1>
+            
+            <!-- 书法简介 -->
+            <section class="intro-section">
+                <p>中国书法艺术有着数千年的历史，从甲骨文到现代书法，经历了漫长的发展过程。书法不仅是文字的书写艺术，更是中国传统文化的重要组成部分。</p>
+            </section>
+
+            <!-- 时间轴 -->
+            <section class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>商周时期（前1600年-前256年）</h3>
+                        <p>甲骨文的出现，标志着中国文字的诞生。青铜器铭文展现了早期书法的庄重与神秘。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>秦汉时期（前221年-220年）</h3>
+                        <p>小篆的规范化和隶书的兴起，为书法艺术奠定了基础。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>魏晋南北朝（220年-589年）</h3>
+                        <p>书法艺术的黄金时期，王羲之"书圣"地位的确立。草书、行书的发展。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>隋唐时期（581年-907年）</h3>
+                        <p>书法艺术的鼎盛时期，各种书体得到全面发展。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>宋元时期（960年-1368年）</h3>
+                        <p>书法艺术的理论建设时期，形成了完整的书法理论体系。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 著名书法家 -->
+            <section class="dynasty-section">
+                <h2>历代著名书法家</h2>
+                <div class="calligrapher-grid">
+                    <div class="calligrapher-card">
+                        <img src="images/libai.jpg" alt="李白" class="calligrapher-img" height="50" width="30">
+                        <div class="calligrapher-info">
+                            <h3>李白</h3>
+                            <p>李白(701年-762年)，字太白，号青莲居士，唐代浪漫主义诗人，被后人 誉为“诗仙</p>
+                        </div>
+                    </div>
+                    <div class="calligrapher-card">
+                        <img src="images/bjy.jpg" alt="白居易" class="calligrapher-img" height="50" width="30">
+                        <div class="calligrapher-info">
+                            <h3>白居易</h3>
+                            <p>白居易(772年-846年)，字乐天，号香山居士，又号醉吟先生，祖籍太原, 到其曾祖父时迁居下邽，生于河南新郑。</p>
+                        </div>
+                    </div>
+                    <div class="calligrapher-card">
+                        <img src="images/dufu.jpg" alt="杜甫" class="calligrapher-img">
+                        <div class="calligrapher-info">
+                            <h3>杜甫</h3>
+                            <p>杜甫 (712年-770年)，字子美，自号少陵野老，世称“杜工部”“杜少陵” 等</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 字体演变 -->
+            <section class="dynasty-section">
+                <h2>书法字体演变</h2>
+                <div class="font-evolution">
+                    <div class="font-item">
+                        <h3>甲骨文</h3>
+                        <p>商代，最早的成熟文字系统</p>
+                    </div>
+                    <div class="font-item">
+                        <h3>金文</h3>
+                        <p>商周时期，铸刻在青铜器上的文字</p>
+                    </div>
+                    <div class="font-item">
+                        <h3>小篆</h3>
+                        <p>秦代，统一文字的标准字体</p>
+                    </div>
+                    <div class="font-item">
+                        <h3>隶书</h3>
+                        <p>秦汉时期，实用性的官方文字</p>
+                    </div>
+                    <div class="font-item">
+                        <h3>楷书</h3>
+                        <p>魏晋时期，规范化的标准字体</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>关于墨韵</h3>
+                <p>墨韵致力于传承和发展中国传统书法文化，为书法爱好者提供学习和交流的平台。</p>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <p>邮箱：contact@moyun.com</p>
+                <p>电话：400-123-4567</p>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <p>微信公众号：墨韵书法</p>
+                <p>新浪微博：@墨韵书法文化</p>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2025 墨韵书法文化展示平台 版权所有</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript文件 -->
+    <script src="js/main.js"></script>
+</body>
+</html>

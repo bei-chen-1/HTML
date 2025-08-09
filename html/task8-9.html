@@ -1,0 +1,116 @@
+<!--
+<tr>                                                              表格中的行
+    <td>&nbsp;</td>                                               表格中的列
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+</tr>
+-->
+<!doctype html>                                                                    <!-- 声明文档类型 -->       
+<html>                                                                             <!-- 文档的开始 -->
+    <head>                                                                         <!-- 文档的头部 -->
+        <meta charset="utf-8">
+        <title>鞋子尺码对照单</title>
+        <style type="text/css">                                                    /* 样式表 */
+            h3{                                                                    /* 标题 */
+                text-align:center;                                                 /* 设置标题居中 */
+                color:#900;                                                     /* 设置标题颜色 */
+            }
+            table{                                                                 /* 表格 */
+                /*border: CSS属性，用于设置元素的边框。
+                10px: 边框的宽度为10像素。
+                solid: 边框的样式为实线。
+                #E7E7E7: 边框的颜色，这是一个浅灰色的十六进制颜色值。
+                */
+                border:10px solid #E7E7E7;                                        /* 设置表格边框 */
+            }                                      
+            tr:first-child{                                                        /* 设置表格第一行 */
+                background:#E7E7E7;                                              /* 设置表格第一行背景颜色 */
+                font-weight:bold;                                                 /* 设置表格第一行字体加粗 */
+            }    
+            td{                                                                    /* 表格中的列 */
+                height:50px;                                                       /* 设置表格列高度 */
+                width:160px;                                                       /* 设置表格列宽度 */
+                text-align:center;                                                 /* 设置表格列文字居中 */
+                vertical-align:middle;                                             /* 设置表格列文字垂直居中 */
+                border-bottom:#E7E7E7 1px solid;                                 /* 设置表格行边框 */
+                border-right:#E7E7E7 1px solid;                                  /* 设置表格列边框 */
+            }
+            td:last-of-type{                                                       /* 设置表格最后一列 */
+                border-right:0px;                                                  /* 设置表格最后一列右边框 */
+            }
+            tr:nth-child(2n){                                                      /* 设置表格奇数行 */
+                background:#CFCFCF;                                              /* 设置表格奇数行背景颜色 */
+            }
+            
+        </style>
+    </head>
+
+    <body>                                                                       <!-- 文档的主体 -->
+        <h3>鞋子尺码对照单</h3>                                                    <!-- 标题 -->
+        <table align="center" cellpadding="0" cellspacing="0">                    <!-- 表格 -->
+            <tr>                                                                  <!-- 表格行 -->
+                <td>脚长（单位：cm）</td>                                          <!-- 表格列 -->  
+                <td>尺码（单位：cm）</td>
+                <td>欧码</td>
+                <td>英码</td>
+                <td>美码</td>
+            </tr>
+            <tr>
+                <td>23.7</td>
+                <td>24</td>
+                <td>38.5</td>
+                <td>5.5</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>24.1</td>
+                <td>24.5</td>
+                <td>39</td>
+                <td>6</td>
+                <td>6.5</td>
+            </tr>
+            <tr>
+                <td>24.5</td>
+                <td>25</td>
+                <td>40</td>
+                <td>6</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>25</td>
+                <td>25.5</td>
+                <td>40.5</td>
+                <td>6.5</td>
+                <td>7.5</td>
+            </tr>
+            <tr>
+                <td>25.4</td>
+                <td>26</td>
+                <td>41</td>
+                <td>7</td>
+                <td>8</td>
+            </tr>
+            <tr>
+                <td>25.8</td>
+                <td>26.5</td>
+                <td>42</td>
+                <td>7.5</td>
+                <td>8.5</td>
+            </tr>
+            <tr>
+                <td>26.2</td>
+                <td>27</td>
+                <td>42.5</td>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <td>26.7</td>
+                <td>27.5</td>
+                <td>43</td>
+                <td>8.5</td>
+                <td>9.5</td>
+            </tr>
+        </table>
+    </body>
+</html>

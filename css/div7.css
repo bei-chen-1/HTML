@@ -1,0 +1,48 @@
+@charset "utf-8";
+/*CSS Document*/
+*{
+    padding: 0px;                              /*清除默认样式*/
+    margin: 0px;                              /*清除默认样式*/
+}
+.player{
+    width: 360px;                              /*设置宽度*/
+    height: 210px;                            /*设置高度*/
+    border:1px solid #000;                      /*设置边框*/
+    border-radius: 6px;                        /*设置圆角*/
+    margin: 50px auto;                          /*居中*/
+    background-image:url(../images/hg.jpg);     /*设置背景图片*/
+    background-size: 360px 200px;              /*设置背景图片大小*/
+}
+.cd{
+    float: left;    /*浮动*/
+    margin-top: 12px;   /*设置图片和文字之间的距离*/
+    margin-left: 20px;   /*设置图片和文字之间的距离*/
+}
+.info{
+    float: left;    /*浮动*/
+    margin-top: 35px;   /*设置图片和文字之间的距离*/
+    margin-left: 26px;   /*设置图片和文字之间的距离*/
+    color: #FFF;    /*设置字体颜色*/
+    font-family: "微软雅黑";    /*设置字体*/
+}
+.info h4{	
+	margin-bottom:15px;     /*设置标题之间的距离*/
+	letter-spacing:1px;     /*设置标题之间的距离*/
+}
+.info p{	
+	margin-bottom:3px;  /*设置标题之间的距离*/
+	font-size:14px;   /*设置标题之间的距离*/
+}
+audio{
+	width:356px;    /*设置图片的宽度*/
+	height:35px;    /*设置图片的高度*/
+}
+.audioplayer{
+	width:356px;    /*设置图片的宽度*/
+	height:36px;    /*设置图片的高度*/
+	float:left;   /*设置图片的浮动*/
+	padding:0 2px;  /*设置图片的间距*/
+	margin-top:8px;  /*设置图片的间距*/
+	background-color:#fff;                      /*设置图片的背景颜色*/
+	border-radius:0 0 6px 6px;                  /*设置图片的圆角*/
+}

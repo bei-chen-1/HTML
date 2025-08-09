@@ -1,0 +1,21 @@
+<!--
+<progress>标签用于定义运行中的任务进度(进程)。
+这个进度可以是不确定的，只表示进度正在进行，但是不清楚还有多少工作量没有完成;
+也可以用0~n之间的任意数值表示进度的完成情况，进度条根据value和max的比值，显示任务进度的百分比。
+例如，用0~100之间的数值表示进度完成的百分比。
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title><progress>标签的使用</title>
+    </head>
+    <body>
+        progress标签用法一：表示任务正在进行
+        <br>工作进行中：
+        <progress></progress>
+        <br>progress标签用法二：表示已完成的任务量
+        <br>已修满学分
+        <progress value="45" max="100"></progress>  
+    </body>
+</html>

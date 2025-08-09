@@ -1,0 +1,85 @@
+<!--
+一、元素的定位：
+    1、元素的位置决定属性：
+        1）定位模式
+        2）边偏移
+    2、元素定位的模式：
+        1）静态定位(static)：
+            默认的定位模式，元素不会被定位，元素会按照正常的文档流进行布局。
+        2）绝对定位(absolute)：
+            元素会脱离文档流，并定位到指定位置。
+        3）相对定位(relative)：
+            元素会脱离文档流，并定位到指定位置。
+        4）固定定位(fixed)：
+            元素会脱离文档流，并定位到指定位置。
+    3、定位模式通过position属性进行设置。
+        选择器{position:属性;}
+        属性值：
+            1）static：默认值，元素会正常显示，不会脱离文档流。
+            2）absolute：元素会脱离文档流，并定位到指定位置。
+            3）relative：元素会脱离文档流，并定位到指定位置。
+            4）fixed：元素会脱离文档流，并定位到指定位置。
+    4、边偏移属性：
+        1）top：元素上边线与父元素上边线之间的距离。
+        2）right：元素右边线与父元素右边线之间的距离。
+        3）bottom：元素下边线与父元素下边线之间的距离。
+        4）left：元素左边线与父元素左边线之间的距离。
+-->
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>层叠等级属性</title>
+        <style type="text/css">
+            body{ 
+                margin:0px;     /*清除默认的边距*/
+                padding:0px;     /*清除默认的内边距*/
+                font-size:18px;     /*设置字体大小*/
+                font-weight:bold;   /*设置字体加粗*/
+            }
+            .father{
+                margin:10px auto;    /*设置外边距*/
+                width:300px;         /*设置宽度*/
+                height:300px;         /*设置高度*/
+                padding:10px;        /*设置内边距*/
+                background-color: #c0c0c0;  /*设置背景颜色*/
+                border: 1px dashed #666;    /*设置边框*/
+                
+            }
+            .box1,.box2,.box3 {
+                width:100px;    /*设置宽度*/
+                height: 50px;    /*设置高度*/			
+                line-height: 50px;  /*设置行高*/
+                text-align:center;  /*设置文本居中*/
+                background-color: #9F6;     /*设置背景颜色*/           
+                margin: 15px 0px;        /*设置外边距*/       
+                border: 1px solid #999;      /*设置边框*/          
+            }
+            .box1{
+                left: 150px;          /*距离原位置左边线150px*/           
+                top: 67px;           /*距离原位置顶部边线100px*/
+                position:fixed; 
+                z-index: 3;      
+                }         
+            .box2{
+                left: 220px;          /*距离原位置左边线150px*/           
+                top: 67px;           /*距离原位置顶部边线100px*/
+                position:fixed;        /*固定定位*/
+                z-index: 2;
+                } 
+            .box3{
+                left: 300px;          /*距离原位置左边线150px*/           
+                top: 67px;           /*距离原位置顶部边线100px*/
+                position:fixed;        /*固定定位*/
+                z-index: 1;
+                }                
+        </style>
+    </head>
+    <body>
+        <div class="father">
+            <div class="box1">box1</div>
+            <div class="box2">box2</div>
+            <div class="box3">box3</div>
+        </div>
+    </body>
+</html>

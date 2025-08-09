@@ -1,0 +1,106 @@
+@charset "UTF-8";                /* 声明编码  utf-8 */
+/*CSS Document*/
+*{                              /* 清除所有标签的默认样式 */
+    margin: 0px;                 /* 清除所有标签的外边距 */
+    padding: 0px;                 /* 清除所有标签的内边距 */
+    border: 0px;                  /* 清除所有标签的边框 */
+}   
+body{
+    margin-top: 10px;             /* 设置页面的顶边距 */
+    font-family: 宋体;            /* 设置页面的字体 */
+    font-size: 12px;              /* 设置页面的字体大小 */
+    background-image: url(../images/bg.gif);          /* 设置页面的背景图片 */
+    background-repeat: repeat-x;                      /* 设置页面的背景图片是否重复 */
+    background-color: #FFF;                         /* 设置页面的背景颜色 */
+}
+#article{                       /* 设置页面的居中显示 */
+    width: 750px;                 /* 设置页面的宽度 */
+    margin:0px auto;              /* 设置页面的左右边距 */
+}
+#aside{                            /* 设置侧边栏的样式 */
+    background-image: url(../images/flower.png);        /* 设置侧边栏的背景图片 */
+    background-repeat: no-repeat;                         /* 设置侧边栏的背景图片是否重复 */
+    background-position: top;                             /* 设置侧边栏的背景图片的位置 */
+    width: 254px;                                         /* 设置侧边栏的宽度 */
+    padding-top: 173px;                                        /* 设置侧边栏的内边距 */
+    float: left;                                          /* 设置侧边栏的浮动 */
+}
+#asidecontent{ 
+    background-color: #FFF;                               /* 侧边栏内容部分的背景颜色 */
+    background-image: url(../images/sidebg.gif);          /* 侧边栏内容部分的背景图片 */
+    background-repeat: no-repeat;                         /* 侧边栏内容部分的背景图片是否重复 */
+    background-position: top;                             /* 侧边栏内容部分的背景图片的位置 */
+    padding: 10px 40px;  /* 侧边栏内容部分的上下内边距  侧边栏内容部分的左右内边距 */
+}
+#asidecontent h3{
+    font-family: 黑体;                                     /* 侧边栏内容部分的标题字体 */
+    font-size: 18px;                                        /* 侧边栏内容部分的标题字体大小 */
+    line-height: 20px;                                      /* 侧边栏内容部分的标题行高 */
+    font-weight: normal;                                    /* 侧边栏内容部分的标题字体是否加粗 */
+    color: #666;                                         /* 侧边栏内容部分的标题字体颜色 */
+    margin-bottom: 10px;                                   /* 侧边栏内容部分的标题下边距 */
+    margin-top: 10px;                                      /* 侧边栏内容部分的标题上边距 */
+    padding-left: 10px;                                     /* 侧边栏内容部分的标题左边距 */
+    border-bottom: 2px #6cf solid;                          /* 侧边栏内容部分的标题下边框 */
+    border-left: 8px #6cf solid;                            /* 侧边栏内容部分的标题左边框 */
+}   
+#asidecontent ul {    
+    margin-left: 30px;                                       /* 侧边栏内容部分的标题左边距 */
+    list-style-type: none;                                    /* 侧边栏内容部分的标题列表样式 */
+}
+#asidecontent ul li {   
+    font-size:15px;                                           /* 侧边栏内容部分的标题字体大小 */     
+    line-height: 1.7em;                                       /* 侧边栏内容部分的标题行高 */
+    font-weight: bold;                                        /* 侧边栏内容部分的标题字体加粗 */
+    display: block;                                           /* 侧边栏内容部分的标题行高 */
+}       
+#asidecontent ul li a { 
+    color:#1b5790;                                            /* 侧边栏内容部分的标题颜色 */
+    text-decoration: none;                                    /* 侧边栏内容部分的标题下划线 */
+}       
+#asidecontent ul li a:hover {
+    color:#e85d64;                                            /* 侧边栏内容部分的标题鼠标悬停颜色 */
+}
+#main{
+    width:488px;                                              /* 主内容部分的宽度 */ 
+    float: right;                                             /* 主内容部分的浮动 */
+}
+#header {
+    text-align:left;                                          /* 标题居左 */ 
+    height: 92px;                                             /* 标题的高度 */
+}
+#header hl {
+    font-family:"黑体";                                        /* 标题的字体 */ 
+    font-size:30px;                                           /* 标题的字体大小 */
+    line-height:30px;                                         /* 标题的行高 */
+    font-weight: normal;                                      /* 标题的粗细 */
+    color: #1B5790;                                            /* 标题的颜色 */
+    padding: 30px 0px 0px;                                      /* 边框的宽度 */
+}
+#maincontent {
+    background-image: url(../images/mainbg.gif);              /* 主内容区的背景图片 */
+    background-position: top;                                 /* 主内容区的背景图片的位置 */
+    background-repeat: no-repeat;                             /* 主内容区的背景图片是否重复 */
+    background-color: #FFF;                                   /* 主内容区的背景颜色 */
+    text-align: left;                                         /* 主内容区文字的对齐方式 */
+    padding:20px 10px 10px 10px;                              /* 主内容区内边距 */
+}   
+#maincontent h2 {
+    font-family: "黑体";                                       /* 主内容区标题的字体 */
+    font-size:24px;                                           /* 主内容区标题的字体大小 */  
+    line-height: 24px;                                         /* 主内容区标题的行高 */
+    font-weight: normal;                                       /* 主内容区标题的字体粗细 */
+    color:#F00;                                                /* 主内容区标题的颜色 */
+    margin-bottom: 10px;                                       /* 主内容区标题与内容之间的距离 */
+}
+#maincontent p {
+    line-height: 1.5em;                                         /* 主内容区段落之间的行间距 */
+    text-indent: 2em;                                            /* 主内容区段落首行缩进 */
+    margin-bottom: 8px;                                          /* 主内容区段落与段落之间的距离 */
+}
+#footer {
+    clear: both;                                                  /* 清除浮动 */
+    text-align: center;                                           /* 底部内容区居中 */
+    font-size: 1lpx;                                                /* 底部内容区字体大小 */
+    margin:20px 10px;                                               /* 底部内容区与页面边界的间距 */
+}

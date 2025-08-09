@@ -1,0 +1,103 @@
+<!--视频与音频 
+1、视频标签
+<video src="视频地址" width="视频宽度" height="视频高度" autoplay="自动播放" loop="循环播放" muted="静音播放" controls="显示控制条"></video>
+
+2、音频标签
+<audio src="音频地址" autoplay="自动播放" loop="循环播放" muted="静音播放" controls="显示控制条"></audio>
+
+3、视频标签属性
+autoplay="自动播放"
+loop="循环播放"
+muted="静音播放"
+controls="显示控制条"
+src="视频地址"
+width="视频宽度"
+height="视频高度"
+preload="预加载"
+poster="视频封面图片"
+
+4、音频标签属性
+autoplay="自动播放"
+loop="循环播放"
+muted="静音播放"
+controls="显示控制条"
+src="音频地址"
+width="音频宽度"
+height="音频高度"
+preload="预加载"
+poster="音频封面图片"
+
+5、语法
+<audio src="音频地址" autoplay="自动播放" loop="循环播放" muted="静音播放" controls="显示控制条"></audio>
+<video src="视频地址" autoplay="自动播放" loop="循环播放" muted="静音播放" controls="显示控制条"></video>
+
+6、<source>标签
+(1)作用：用于指定媒体文件的地址
+(2)语法：<source src="媒体文件地址" type="媒体文件类型">
+(3)支持的媒体文件类型：
+audio: mp3,wav,ogg,aac,m4a,m4r,wma,amr
+video: mp4,m4v,ogg,webm,wmv,mpg,mpeg,mov,3gp,3g2
+
+7、视频与音频的DOM操作
+(1)操作方法
+load()                       加载媒体文件
+play()                       播放媒体文件
+pause()                      暂停媒体文件
+stop()                       停止媒体文件
+seek(time)                   跳转到指定时间
+volume(num)                  设置音量
+muted(true/false)            静音
+autoplay(true/false)         自动播放
+loop(true/false)             循环播放
+controls(true/false)         显示控制条
+(2)DOM属性
+currentSrc                    当前播放的媒体文件
+duration                     媒体文件的总时长
+currentTime                  当前播放的位置
+volume                       音量
+muted                        静音
+autoplay                     自动播放
+loop                         循环播放
+controls                     显示控制条
+error                       错误信息
+(3)DOM操作事件
+play                         播放
+playing                      正在播放
+pause                        暂停
+seeking                      正在寻找
+seeked                       寻找完成
+ended                        播放完成
+error                        错误
+abort                        取消
+canplay                      可以播放
+canplaythrough               可以播放完毕
+loadstart                    开始加载
+progress                     加载中
+suspend                      暂停加载
+timeupdate                   时间更新
+durationchange              时长改变
+volumeChange                 音量改变
+-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>音乐播放器</title>
+        <link rel="stylesheet" href="../css/div7.css" type="text/css">
+    </head>
+    <body>
+        <div class="player">
+            <div class="cd">
+                <img src="../images/cd.gif" width="150" height="150">
+            </div>
+            <div class="info">
+                <h4>夜的钢琴曲（5）</h4>
+                <p>编曲：石进</p>
+                <p>谱曲：石进</p>
+                <p>音乐风格：钢琴</p>
+            </div>
+            <div class="audioplayer">
+                <audio src="../sound/music1.mp3" controls></audio>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>墨韵 - 中国书法文化展示平台</title>
+    <meta name="description" content="墨韵是一个致力于展示和传播中国传统书法文化的平台，提供书法历史、作品欣赏、在线学习等服务。">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">
+                <img src="images/logo5.png" alt="墨韵logo" class="logo-img">
+                <span class="logo-text">墨韵</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="history.html">书法历史</a></li>
+                <li><a href="gallery.html">作品欣赏</a></li>
+                <li><a href="resources.html">学习资源</a></li>
+                <li><a href="register.html">注册/登录</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="main-content">
+        <!-- 轮播图部分 -->
+        <section class="slider" id="main-slider">
+            <div class="slider-item active">
+                <img src="images/sj1.jpg" alt="书法作品1">
+                <div class="slider-caption">
+                    <h2>传承千年文化</h2>
+                    <p>感受汉字之美，品味书法艺术</p>
+                </div>
+            </div>
+            <div class="slider-item">
+                <img src="images/sj2.jpg" alt="书法作品2">
+                <div class="slider-caption">
+                    <h2>书法艺术精髓</h2>
+                    <p>探索书法的历史与发展</p>
+                </div>
+            </div>
+            <div class="slider-item">
+                <img src="images/sj3.jpg" alt="书法作品3">
+                <div class="slider-caption">
+                    <h2>在线学习平台</h2>
+                    <p>专业的书法学习资源</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 内容板块 -->
+        <section class="features container">
+            <h2 class="section-title">书法艺术之美</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <img src="images/sj4.jpg" alt="书法历史" class="feature-img">
+                    <h3>书法历史</h3>
+                    <p>探索中国书法艺术发展的历史长河，了解不同时期的书法特点和演变。</p>
+                    <a href="history.html" class="btn">了解更多</a>
+                </div>
+                <div class="feature-item">
+                    <img src="images/sj5.jpg" alt="名家作品" class="feature-img">
+                    <h3>名家作品</h3>
+                    <p>欣赏历代书法大师的传世佳作，感受艺术的永恒魅力。</p>
+                    <a href="gallery.html" class="btn">在线欣赏</a>
+                </div>
+                <div class="feature-item">
+                    <img src="images/sj6.jpg" alt="书法教程" class="feature-img">
+                    <h3>书法教程</h3>
+                    <p>从基础入门到高级技巧，系统的书法学习资源助您提升书法水平。</p>
+                    <a href="resources.html" class="btn">开始学习</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 最新动态 -->
+        <section class="news container">
+            <h2 class="section-title">最新动态</h2>
+            <div class="news-grid">
+                <article class="news-item">
+                    <h3>书法艺术讲座</h3>
+                    <p>每周日下午2点，知名书法家在线分享书法创作经验和技巧。</p>
+                    <time>2024-03-10</time>
+                </article>
+                <article class="news-item">
+                    <h3>线上书法展</h3>
+                    <p>优秀书法作品在线展览，展示当代书法艺术的新发展。</p>
+                    <time>2024-03-15</time>
+                </article>
+                <article class="news-item">
+                    <h3>书法比赛</h3>
+                    <p>2024年全国青少年书法大赛开始报名，欢迎广大书法爱好者参与。</p>
+                    <time>2024-03-20</time>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>关于墨韵</h3>
+                <p>墨韵致力于传承和发展中国传统书法文化，为书法爱好者提供学习和交流的平台。</p>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <p>邮箱：contact@moyun.com</p>
+                <p>电话：400-123-4567</p>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <p>微信公众号：墨韵书法</p>
+                <p>新浪微博：@墨韵书法文化</p>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2024 墨韵书法文化展示平台 版权所有</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript文件 -->
+    <script src="js/main.js"></script>
+    <script src="js/slider.js"></script>
+    <script>
+        // 初始化轮播图
+        document.addEventListener('DOMContentLoaded', function() {
+            new Slider('main-slider', {
+                autoplay: true,
+                interval: 5000
+            });
+        });
+    </script>
+</body>
+</html>

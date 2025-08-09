@@ -1,0 +1,36 @@
+<!----
+如果选择器定义的样式完全相同或部分相同，就可以用并集选择器为他们定义相同的CSS样式，
+在并集选择器中，使用逗号隔开，这样避免了多次定义相同的css样式代码，极大的降低了代码冗余
+-->
+<!doctype html>                                                       <!--声明文档类型-->
+<html>                                                               <!--定义html文档-->
+    <head>                                                           <!--定义文档头部-->
+        <meta charset="utf-8">                                       <!--设置文档编码格式-->
+        <title>并集选择器的使用</title>                               <!--设置文档标题-->
+        <style type="text/css">                                      /*义文档样式*/
+            p,                                                        /*选择p元素*/
+            h1,                                                       /*选择h1元素*/
+            h2,                                                       /*选择h2元素*/
+            h2.special,                                               /*选择h2.special类*/
+            .one,                                                     /*选择.one类*/
+            p#two {                                                   /*选择id为two的p元素*/
+                text-decoration: underline;                           /*下划线*/
+                font-size: 15px;                                      /*字体大小*/
+            }
+            
+            /* p,h1,h2,h2.special,.one,                                                     
+            p#two {                                               
+                text-decoration: underline;                    
+                font-size: 15px;                                    
+            } */
+        </style>    
+    </head> 
+    <body>                                                            <!--定义网页内容-->
+        <p>并集选择器的使用 </p>                                        <!--并集选择器的使用-->
+        <h1>并集选择器的使用 </h1>                                      <!--并集选择器的使用-->
+        <h2>并集选择器的使用 </h2>                                      <!--并集选择器的使用-->
+        <h2 class="special">并集选择器的使用 </h2>  
+        <span class="one">并集选择器的使用 </span>
+        <p id="two">并集选择器的使用 </p>
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!--
+spellcheck 属性
+
+spellcheck 属性规定是否对元素的输入内容进行拼写和语法检查。一般情况下，可以对以下内容进行拼写检查:input元素中的文本值(非密码)、
+textarea元素中的文本、可编辑元素中的文本等。 
+该属性有两个值:true 和 false，默认值为true。
+当属性值为true时，检查拼写和语法;当属性值为false时，不进行检查。
+
+1. `cols="40"`
+
+设置文本区域的可见宽度（以字符数为单位）。
+这里设置为 40，表示文本框大约可以显示 40 个字符的宽度（实际宽度取决于字体大小）。
+2. `rows="3"`
+
+设置文本区域的可见高度（以行数为单位）。
+这里设置为 3，表示文本框默认显示 3 行文本。
+
+3. `spellcheck="true"`
+
+启用浏览器内置的拼写检查功能。
+如果用户输入拼写错误的单词，浏览器可能会用红色波浪线标记（取决于浏览器支持）。
+-->
+<!doctype html> 
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>spellcheck属性的使用</title>
+    </head>
+
+    <body>
+        spellcheck属性值为true：<br><br>
+        <textarea cols="40" rows="3" spellcheck="true"></textarea>
+        <br><br>spellcheck属性值为false：<br><br>
+        <textarea cols="40" rows="3" spellcheck="false"></textarea>
+    </body>
+</html>

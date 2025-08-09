@@ -1,0 +1,88 @@
+<!--
+<tr>                                                              表格中的行
+    <td>&nbsp;</td>                                               表格中的列
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+</tr>
+-->
+<!doctype html>                                                                    <!-- 声明文档类型 -->       
+<html>                                                                             <!-- 文档的开始 -->
+    <head>                                                                         <!-- 文档的头部 -->
+        <meta charset="utf-8">
+        <title>表格样式</title>
+        <style type="text/css">                                                    /* 样式表 */
+            h3{                                                                    /* 标题 */
+                text-align:center;                                                 /* 设置标题居中 */
+                color:#900;                                                     /* 设置标题颜色 */
+            }
+            table{                                                                 /* 表格 */
+                /*border: CSS属性，用于设置元素的边框。
+                10px: 边框的宽度为10像素。
+                solid: 边框的样式为实线。
+                #E7E7E7: 边框的颜色，这是一个浅灰色的十六进制颜色值。
+                */
+                border:10px solid #E7E7E7;                                        /* 设置表格边框 */
+            }                                      
+            tr:first-child{                                                        /* 设置表格第一行 */
+                background:#E7E7E7;                                              /* 设置表格第一行背景颜色 */
+                font-weight:bold;                                                 /* 设置表格第一行字体加粗 */
+            }    
+            td{                                                                    /* 表格中的列 */
+                height:50px;                                                       /* 设置表格列高度 */
+                width:160px;                                                       /* 设置表格列宽度 */
+                text-align:center;                                                 /* 设置表格列文字居中 */
+                vertical-align:middle;                                             /* 设置表格列文字垂直居中 */
+                border-bottom:#E7E7E7 1px solid;                                 /* 设置表格行边框 */
+                border-right:#E7E7E7 1px solid;                                  /* 设置表格列边框 */
+            }
+            td:last-of-type{                                                       /* 设置表格最后一列 */
+                border-right:1px;                                                  /* 设置表格最后一列右边框 */
+            }
+            tr:nth-child(2n+1){                                                      /* 设置表格偶数行 */
+                background:#CFCFCF;                                              /* 设置表格奇数行背景颜色 */
+            }
+            
+        </style>
+    </head>
+
+    <body>                                                                       <!-- 文档的主体 -->
+        <table align="center" cellpadding="0" cellspacing="0">                    <!-- 表格 -->
+            <tr>                                                                  <!-- 表格行 -->
+                <td>名称</td>                                                     <!-- 表格列 -->  
+                <td>单价</td>
+                <td>数量</td>
+                <td>合计</td>
+            </tr>
+            <tr>
+                <td>电磁炉</td>
+                <td>128</td>
+                <td>2</td>
+                <td>256</td>
+            </tr>
+            <tr>
+                <td>电水壶</td>
+                <td>50</td>
+                <td>10</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>电风扇</td>
+                <td>99</td>
+                <td>1</td>
+                <td>99</td>
+            </tr>
+            <tr>
+                <td>运费</td>
+                <td></td>
+                <td></td>
+                <td>60</td>
+            </tr>
+            <tr>
+                <td>合计</td>
+                <td></td>
+                <td></td>
+                <td>885</td>
+            </tr>
+        </table>
+    </body>
+</html>

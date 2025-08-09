@@ -1,0 +1,30 @@
+<!--
+contenteditable属性规定是否可以编辑元素的内容，使用前提是该元素必须获得鼠标焦点且不是只读的。
+该属性有两个值:true 和 false，默认值为false。
+当属性值为true时，表示内容可编辑;当属性值为false时，表示内容不可编辑。
+-->
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>contenteditable属性的使用</title>
+    </head>
+
+    <body>
+        <h2>不可编辑的菜单</h2>
+        <ul>        
+        <li>菜单1</li>
+        <li>菜单2</li>
+        <li>菜单3</li>
+        <li>菜单4</li>
+        </ul>
+
+        <h2 contenteditable="true">可编辑的菜单</h2>
+        <ul contenteditable="true">
+        <li>菜单1</li>
+        <li>菜单2</li>
+        <li>菜单3</li>
+        <li>菜单4</li>
+        </ul>
+    </body>
+</html>

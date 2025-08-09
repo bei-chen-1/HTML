@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>网站导航条</title>
+        <style  type="text/css">
+            *{                    /*清除内外边距*/
+                margin: 0px;
+                padding: 0px;
+            }
+            #menu{
+                width: 100%;        /*设置导航条的宽度*/
+                height: 35px;       /*设置导航条的高度*/
+                margin: 20px auto;   /*设置导航条的居中*/
+                background: #84e7f8; /*设置导航条的背景颜色*/
+            }
+            #menu a{
+                font-size: 14px;      /*设置导航条的字体大小*/
+                font-family: "microsoft yahei"; /*设置导航条的字体*/
+                color: #FFF;      /*设置导航条的字体颜色*/
+                width: 113px;      /*设置导航条的宽度*/
+                height: 35px;      /*设置导航条的高度*/
+                display: block;     /*设置导航条为块级元素*/
+                float: left;       /*设置导航条为左浮动*/
+                font-weight: 400;    /*设置导航条的字体加粗*/
+                text-align: center;   /*设置导航条的字体居中*/  
+                line-height: 35px;   /*设置导航条的字体行高*/
+                text-decoration: none; /*设置导航条的字体无下划线*/
+            }
+            #menu a:hover{          /*设置导航条的鼠标悬停*/
+                background: #F00; /*设置导航条的背景颜色*/
+            }
+            #menu a.index{
+                background: #b31610; /*设置导航条的背景颜色*/
+            }
+
+        </style>        
+    </head>
+    <body>
+        <div id="menu">
+            <a href="" class="index">今日上新</a>
+            <a href="">闪购自营</a>
+            <a href="">潮流服饰</a>
+            <a href="">品质鞋包</a>
+            <a href="">运动户外</a>
+            <a href="">居家生活</a>
+            <a href="">母婴童装</a>
+            <a href="">时尚轻奢</a>
+        </div>
+    </body>
+</html>

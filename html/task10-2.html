@@ -1,0 +1,41 @@
+﻿<!---
+边框宽度通过border-width属性设置，单位为像素(px)，具体格式如下:
+border-width:上边框[右边框 下边框左边框];
+设置一个值表示“四条边”，
+设置两个值表示“上、下/左、右”
+设置三个值表示“上/左、右/下”
+设置四个值表示“上/右/下/左”
+-->
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>边框宽度的设置</title>
+		<style type="text/css">
+			div{
+				border-style:solid; /*设置边框样式为单实线*/
+			}
+			#box1{
+				border-width:1px;  /*四条边框的宽度都为1像素*/
+			}
+			#box2{
+				border-width:1px 2px; /*上、下边框的宽度为2像素，左、右边框的宽度为1像素*/
+			}
+			#box3{
+				border-width:2px 3px 4px; /*上边框的宽度为2像素，左、右边框的宽度为3像素，下边框的宽度为4像素*/
+			}
+			#box4{
+				border-width:2px 3px 4px 6px; /*上边框的宽度为2像素，右边框的宽度为3像素，下边框的宽度为4像素 左边框的宽度为5像素*/
+			}
+		</style>
+	</head>
+	<body>
+		<div id="box1">设置四条边框的宽度为1像素，单实线</div>
+		<p></p>
+		<div id="box2">设置上、下边框的宽度为2像素，左、右边框的宽度为1像素，单实线</div>
+		<p></p>
+		<div id="box3">设置上边框的宽度为2像素，左、右边框的宽度为3像素，下边框的宽度为4像素，单实线</div>
+		<p></p>
+		<div id="box4">设置上边框的宽度为2像素，左、右边框的宽度为3像素，下边框的宽度为4像素，单实线</div>
+	</body>
+</html>

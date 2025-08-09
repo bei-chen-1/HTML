@@ -1,0 +1,36 @@
+<!-- 
+1、在W3C标准中，定义盒子模型的宽度（width）或高度（height），仅表示盒子模型中内容的宽度或高度。
+而在实际应用中，当一个盒子的总宽度或总高度确定后若想设置盒子的边框或者内边距，就需要修改盒子的宽度和高度才能保持盒子的总宽度或总高度保持不变。
+
+2、box-sizing属性用于定义盒模型的尺寸计算方式.
+3、box-sizing属性用于定义盒子的宽度(width)或高度(height)是否包含元素的边框和内边距，它有两个属性值，含义如下。
+-------------content-box;定义盒子的宽度(width)或高度(height)时,不包含元素的边框和内边距	色	
+-------------border-box:定义盒子的宽度(width)或高度(height)时，包含元素的边框和内边距。	 
+-->
+<!doctype html>                                                             <!-- 定义文档类型 -->
+<html>                                                                       <!-- 定义html标签 -->
+    <head>                                                                   <!-- 定义head标签 -->
+        <meta charset="utf-8">                                               <!-- 定义字符集 -->
+        <title>box-sizing属性</title>                                         <!-- 定义标题 -->
+        <style type="text/css">                                              /* 定义css样式 */
+        div{            
+            width:230px;                                                      /* 定义盒子的宽度 */
+            height:80px;                                                       /* 定义盒子的高度 */
+            margin:10px auto;                                                   /* 定义盒子居中 */
+            border:4px solid #000;                                             /* 定义盒子边框 */
+            padding:10px;                                                      /* 定义盒子的内边距 */
+            }
+        #box1{
+            box-sizing:content-box;                                               /* 定义盒子的宽度和高度包含边框和内边距 */
+        }
+        #box2{
+            box-sizing:border-box;                                                /* 定义盒子的宽度和高度不包含边框和内边距 */
+        }
+        </style>
+    </head>
+
+    <body>
+    <div id="box1">box1:content-box</div>                                     <!-- 定义div标签 -->
+    <div id="box2">box2:border-box</div>
+    </body>
+</html>

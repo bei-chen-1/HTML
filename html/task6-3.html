@@ -1,0 +1,21 @@
+<!-- 
+1、链接式样式将所有的CSS样式代码单独放在样式文件(扩展名为.css)中，通过<link>标签将样式文件链接到HTML文档中。
+2、<link>标签可以放在<head>..</head>
+3、标签内的任意位置,链接式样式的语法格式如下:
+<head>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head> 
+4、其中，href属性用于指定外部样式文件的相对路径;rel属性用于定义当前文档与被链接文档的关系，
+   "stylesheet"值表示被链接的文档是一个样式文件;type属性用于说明链接的外部文件是 CSS 样式文件。
+-->
+<!DOCTYPE html> 
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>链接式样式的使用</title>                                                           <!-- 标题 -->
+        <link href="../css/style1.css" rel="stylesheet" type="text/css"></link>                  <!-- 链接外部样式文件 -->
+    </head>
+    <body>
+        <p>链接式样式的优势：能够使多张网页共用CSS样式代码</p>
+    </body>
+</html>

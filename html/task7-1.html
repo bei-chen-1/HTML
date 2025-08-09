@@ -1,0 +1,42 @@
+<!--
+(1)默认情况:文字为蓝色，带有下画线;
+(2)单击时:文字为红色，带有下画线;
+(3)单击后:文字为紫色，带有下画线:
+
+a:link未访问过的超链接                                              a:hover鼠标指针经过或悬停
+a:visited访问过的超链接                                             a:active鼠标按下而未放开
+-->
+
+<!doctype html>                                               <!-- 声明为HTML5文档 -->
+<html>                                                        <!-- 文档的根标签 -->
+<head>                                                        <!-- 文档的头部 -->
+<meta charset="utf-8">                                        <!-- 指定文档的编码格式 -->
+<title>链接伪类的使用</title>                                  <!-- 文档的标题 -->
+<style type="text/css">                                        /*文档的样式表 */
+a:link {                                                       /* a标签的伪类 */
+	color: #F60;                                             /* 设置链接的颜色 */
+	text-decoration: none;                                     /* 去除链接的下划线 */
+}
+a:visited {                                                    /* a标签的伪类 */
+	color: rgb(185, 6, 141);                                /* 设置链接的颜色 */
+	text-decoration: none;                                     /* 去除链接的下划线 */
+}                                                              /* a标签的伪类 */
+a:hover {                                                      /* a标签的伪类 */
+	color: #00F;                                             /* 设置链接的颜色 */
+	text-decoration: underline;                               /* 设置链接的下划线 */
+}
+a:active {                                                     /* a标签的伪类 */
+	color: #690;                                             /* 设置链接的颜色 */
+	text-decoration: none;                                     /* 去除链接的下划线 */
+}
+</style>
+</head>
+
+<body>                                                        <!-- 文档的主题内容 -->
+<a href="#">商城首页</a>                                          <!-- 链接 -->
+<a href="#">潮流饰品</a>                                          <!-- 链接 -->
+<a href="#">母婴童装</a>                                          <!-- 链接 -->
+<a href="#">家装家纺</a>
+<a href="#">手机数码</a>
+</body>
+</html>

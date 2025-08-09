@@ -1,0 +1,45 @@
+<!-- 
+background-image:linear-gradient(渐变角度,起始值1 起始位置,起始值2 起始位置,...,起始值n 起始位置); 
+
+渐变角度：
+取值范围：0-360deg
+to top	从上到下---0deg
+to right	从左到右---90deg
+to bottom	从下到上---180deg
+to left	从右到左---270deg
+to top left	从右上到左下
+to top right	从左上到右下
+to bottom left	从右下到左上
+to bottom right	从左下到右上
+
+渐变起始位置：
+百分比：0-100%
+keyword：from、to、center
+
+渐变起始位置的keyword：
+from	起始位置
+to	结束位置
+center	中间位置
+-->
+<!doctype html>                                            <!--定义文档类型--> 
+<html>              
+    <head>                                                <!--定义文档头部-->
+        <meta charset="utf-8">
+        <title>线性渐变</title>
+        <style type="text/css">
+        div{
+            width:200px;
+            height:200px;
+            margin:10px auto;
+            border:1px solid #000;
+            /* background-image:linear-gradient(to right,#F00,#0F0); */
+            background-image:linear-gradient(to bottom right,#F00,#0F0);
+            /* background-image:linear-gradient(90deg,#F00,#0F0 50%,#00F 80%); */
+        }	
+        </style>
+    </head>
+
+    <body>
+        <div></div>
+    </body>
+</html>

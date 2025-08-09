@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注册/登录 - 墨韵</title>
+    <meta name="description" content="注册成为墨韵会员，获取更多书法学习资源和交流机会。">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 注册页面特定样式 */
+        .auth-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        .auth-tabs {
+            display: flex;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+        }
+
+        .auth-tab {
+            padding: 15px 30px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            color: #666;
+            border-bottom: 2px solid transparent;
+            margin-bottom: -2px;
+        }
+
+        .auth-tab.active {
+            color: #c41230;
+            border-bottom-color: #c41230;
+        }
+
+        .auth-form {
+            display: none;
+        }
+
+        .auth-form.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .form-control:focus {
+            border-color: #c41230;
+            outline: none;
+        }
+
+        .form-control.is-invalid {
+            border-color: #dc3545;
+        }
+
+        .form-control.is-valid {
+            border-color: #28a745;
+        }
+
+        .form-check {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .form-check-input {
+            margin-right: 10px;
+        }
+
+        .form-feedback {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .auth-footer {
+            margin-top: 30px;
+            text-align: center;
+            color: #666;
+        }
+
+        .social-login {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            margin: 0 10px;
+            border-radius: 50%;
+            background: #f1f1f1;
+            color: #333;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .social-btn:hover {
+            background: #e0e0e0;
+        }
+
+        .social-icon {
+            font-size: 24px;
+        }
+
+        .forgot-password {
+            display: block;
+            text-align: right;
+            margin-top: 10px;
+            color: #666;
+            text-decoration: none;
+        }
+
+        .forgot-password:hover {
+            color: #c41230;
+        }
+
+        .terms-text {
+            font-size: 14px;
+            color: #666;
+            margin-top: 20px;
+        }
+
+        .terms-link {
+            color: #c41230;
+            text-decoration: none;
+        }
+
+        .terms-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">
+                <img src="images/logo5.png" alt="墨韵logo" class="logo-img">
+                <span class="logo-text">墨韵</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="history.html">书法历史</a></li>
+                <li><a href="gallery.html">作品欣赏</a></li>
+                <li><a href="resources.html">学习资源</a></li>
+                <li><a href="register.html">注册/登录</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="main-content">
+        <div class="container">
+            <div class="auth-container">
+                <!-- 标签切换 -->
+                <div class="auth-tabs">
+                    <div class="auth-tab active" data-tab="register">注册</div>
+                    <div class="auth-tab" data-tab="login">登录</div>
+                </div>
+                
+                <!-- 注册表单 -->
+                <form id="register-form" class="auth-form active">
+                    <div class="form-group">
+                        <label for="username" class="form-label">用户名</label>
+                        <input type="text" id="username" name="username" class="form-control" placeholder="请输入用户名（3-20个字符）">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">电子邮箱</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="请输入有效的电子邮箱">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password" class="form-label">密码</label>
+                        <input type="password" id="password" name="password" class="form-control" placeholder="请输入密码（至少6个字符）">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirm-password" class="form-label">确认密码</label>
+                        <input type="password" id="confirm-password" name="confirmPassword" class="form-control" placeholder="请再次输入密码">
+                    </div>
+                    
+                    <div class="form-check">
+                        <input type="checkbox" id="agree-terms" name="agreeTerms" class="form-check-input">
+                        <label for="agree-terms">我已阅读并同意<a href="#" class="terms-link">用户协议</a>和<a href="#" class="terms-link">隐私政策</a></label>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">注册</button>
+                    
+                    <p class="terms-text">
+                        注册即表示您同意我们的条款和条件，并确认您已阅读我们的隐私政策，包括我们的Cookie使用条款。
+                    </p>
+                </form>
+                
+                <!-- 登录表单 -->
+                <form id="login-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="login-email" class="form-label">电子邮箱</label>
+                        <input type="email" id="login-email" name="email" class="form-control" placeholder="请输入您的电子邮箱">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="login-password" class="form-label">密码</label>
+                        <input type="password" id="login-password" name="password" class="form-control" placeholder="请输入您的密码">
+                        <a href="#" class="forgot-password">忘记密码？</a>
+                    </div>
+                    
+                    <div class="form-check">
+                        <input type="checkbox" id="remember-me" name="rememberMe" class="form-check-input">
+                        <label for="remember-me">记住我</label>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">登录</button>
+                    
+                    <div class="social-login">
+                        <p>或使用以下方式登录</p>
+                        <div class="social-buttons">
+                            <a href="#" class="social-btn" title="微信登录">
+                                <span class="social-icon">W</span>
+                            </a>
+                            <a href="#" class="social-btn" title="QQ登录">
+                                <span class="social-icon">Q</span>
+                            </a>
+                            <a href="#" class="social-btn" title="微博登录">
+                                <span class="social-icon">S</span>
+                            </a>
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="auth-footer">
+                    <p>墨韵 - 传承中国书法文化的在线平台</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>关于墨韵</h3>
+                <p>墨韵致力于传承和发展中国传统书法文化，为书法爱好者提供学习和交流的平台。</p>
+            </div>
+            <div class="footer-section">
+                <h3>联系我们</h3>
+                <p>邮箱：contact@moyun.com</p>
+                <p>电话：400-123-4567</p>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <p>微信公众号：墨韵书法</p>
+                <p>新浪微博：@墨韵书法文化</p>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2024 墨韵书法文化展示平台 版权所有</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript文件 -->
+    <script src="js/main.js"></script>
+    <script src="js/form-validation.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 表单验证初始化
+            const registerValidator = new FormValidator('register-form');
+            
+            // 标签切换功能
+            const tabs = document.querySelectorAll('.auth-tab');
+            const forms = document.querySelectorAll('.auth-form');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // 移除所有标签的active类
+                    tabs.forEach(t => t.classList.remove('active'));
+                    // 为当前标签添加active类
+                    this.classList.add('active');
+                    
+                    // 获取对应的表单
+                    const formId = this.getAttribute('data-tab') + '-form';
+                    
+                    // 隐藏所有表单
+                    forms.forEach(form => form.classList.remove('active'));
+                    
+                    // 显示当前表单
+                    document.getElementById(formId).classList.add('active');
+                });
+            });
+            
+            // 登录表单提交
+            document.getElementById('login-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // 这里可以添加登录逻辑
+                console.log('登录表单提交');
+                
+                // 显示成功提示
+                const successMessage = document.createElement('div');
+                successMessage.className = 'alert alert-success';
+                successMessage.textContent = '登录成功！';
+                successMessage.style.cssText = `
+                    background-color: #d4edda;
+                    color: #155724;
+                    padding: 15px;
+                    margin-bottom: 20px;
+                    border: 1px solid #c3e6cb;
+                    border-radius: 4px;
+                `;
+                this.insertBefore(successMessage, this.firstChild);
+                
+                // 3秒后移除成功提示
+                setTimeout(() => {
+                    successMessage.remove();
+                }, 3000);
+            });
+        });
+    </script>
+</body>
+</html>

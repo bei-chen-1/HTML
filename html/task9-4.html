@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>通配符选择器</title>
+        <style type="text/css">
+            *{
+                margin: 0;
+                padding: 0;
+                background-color: lightcoral;
+            }
+
+            .p1 .p2{
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <p>
+            通配符选择器用“*”表示，他能匹配网页中的所有元素，通配符选择器设置的样式将对网页中的所有标记元素都起作用。
+            实际工作不建议使用通配符选择器，因为使用它设置样式，样式会应用到所有的元素上，容易造成混乱。
+        </p>
+        <p>
+            通配符选择器的格式：
+            *{属性1:属性值1;属性2:属性值2;属性3:属性值3;}
+        </p>
+
+        <p class="p1 p2">
+          同时应用多个CSS样式,同时使用.p1 .p2  ,中间用空格隔开
+        </p>
+    </body>
+</html>

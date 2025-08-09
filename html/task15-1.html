@@ -1,0 +1,102 @@
+<!DOCTYPE html> 
+<html>
+   <head>
+        <meta charset="utf-8">
+        <title>登录</title>                 
+        <style>
+            *{
+              margin: 0;
+              padding: 0;
+             }
+ 
+            .container{
+              height: 100%;
+              background-image: linear-gradient(to right,#a3fbf9,#f89ed0);
+             } 
+ 
+            body{
+              text-align: center;
+             } 
+ 
+            h1{
+              font-size: 45px;
+             }
+ 
+            a:link,a:visited{
+              color: rgba(230, 28, 139, 0.35);
+              text-decoration: none;
+             }
+ 
+            a:hover{
+              color: cyan;
+              text-decoration: none;
+             }
+ 
+            table{
+              background-color: white;
+              margin-top: 50px;
+              margin-left: 440px;
+              width: 480px;
+              height: 600px;
+              border-radius: 20px;
+             }
+ 
+           .login input{
+              font-size: 20px;
+              width: 200px;
+              height: 40px;
+              background-image: linear-gradient(to right,#a3fbf9,#f89ed0);
+              color: #fff;
+              border-radius: 20px;
+             }
+ 
+            input{
+              outline: none;
+              width: 350px;
+              border-bottom: 1px solid #dbdbdb;
+              border-top: 0;
+              border-left: 0;
+              border-right: 0;
+             }
+ 
+            ::placeholder{
+              font-size: 14px;
+             }
+         </style>
+   </head>
+    <body class="container">                                                         
+        <form action="#" method="post" autocomplete="on">
+            <table>
+                 <tr>
+                    <td class="login-wrapper">
+                        <h1>登录</h1>
+                    </td>
+                 </tr>
+                 <tr>
+                    <td>
+                        <label><input type="text" placeholder="用户名" maxlength="10" required/></label>
+                    </td>
+                 </tr>
+                 <tr>
+                    <td>
+                        <label><input type="text" placeholder="密码" maxlength="20" required/></label>
+                    </td>
+                 </tr>
+                 <tr>
+                    <td>
+                        <scan class="login">
+                            <input type="submit" value="登录"/>
+                        </scan>
+                    </td>
+                 </tr>
+                 <tr>
+                    <td>
+                        <scan id="post">
+                            没有账号？<a href="#">注册</a>
+                        </scan>
+                    </td>
+                 </tr>
+            </table>
+        </form>
+    </body>
+</html>

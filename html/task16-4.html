@@ -1,0 +1,25 @@
+<!-- 
+datalist元素的使用
+1、datalist元素是表单元素的功能，用于为表单元素提供数据列表
+2、datalist元素可以和表单元素关联，当用户输入表单元素时，会自动显示数据列表中的数据
+
+-->
+<!doctype html>
+<html>
+  <head>
+      <meta charset="utf-8">
+      <title>datalist元素的使用</title>
+    </head>
+
+  <body>
+    <form action="#" method="post">
+      <h2>常用网址</h2>
+      <input name="myurl" type="url" list="urlList">
+      <datalist id="urlList">
+        <option value="http://www.baidu.com">百度</option>
+        <option value="http://www.qq.com">腾讯</option>
+        <option value="http://www.taobao.com">淘宝</option>
+      </datalist>
+    </form>
+  </body>
+</html>

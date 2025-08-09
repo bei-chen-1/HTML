@@ -1,0 +1,33 @@
+<!doctype html>                                          <!--   声明html   -->
+<html>                                                   <!--   根标签   -->
+    <head>                                                <!--   标签头   -->
+        <meta charset="utf-8">                             <!--   编码格式   -->
+        <title>使用overflow属性清除浮动</title>                    <!--   标题   -->
+        <style type="text/css">                            /*  样式表  */
+        .father {                                          /*  父元素  */
+            background-color: #c0c0c0;                     /*  背景色   */
+            border: 1px dashed #666;                        /*  边框   */
+            /*overflow:hidden;                                    清除浮动(可)   */
+            /*overflow:scroll;                                    清除浮动(不可)   */
+            overflow:auto;                                    /*清除浮动 (可)*/
+            /*overflow:visible;                                  清除浮动(可)   */
+            }   
+        .box1,.box2,.box3 {                                /*  子元素  */
+            line-height: 40px;                             /*  行高   */
+            background-color:#9F6;                       /*背景色*/
+            margin: 15px;                                  /*外边距*/
+            height: 40px;                                   /*高度*/
+            padding: 0px 10px;                              /*内边距*/
+            border: 1px solid #999;                      /*边框*/
+            float:left;                                      /*浮动*/ 
+        }
+        </style>
+    </head>
+    <body>
+        <div class="father">
+            <div class="box1">box1</div>
+            <div class="box2">box2</div>
+            <div class="box3">box3</div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,7 @@
+@charset "UTF-8";                                  /*声明编码格式*/
+p{                                                  /*选择器*/
+    font-family: "黑体";                            /*字体*/
+    font-size: 24px;                               /*字号*/
+    color: #390;                                 /*颜色*/
+    text-decoration: underline;                    /*下划线*/
+}

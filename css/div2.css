@@ -1,0 +1,133 @@
+@charset "utf-8";                                                   /*声明编码*/
+/* CSS Document */
+*{          
+	border: 0px;                                             /*去掉默认的边距*/
+	margin: 0px;                                             /*去掉默认的边距*/
+	padding: 0px;                                            /*去掉默认的边距*/
+}
+body {	                                                      /*设置网页背景*/
+	background: url("../images/line.jpg") repeat-x  ;          /*设置网页背景*/
+	font-family: Arial, Helvetica, sans-serif;                /*设置网页字体*/
+	font-size: 11px;                                          /*设置网页字体大小*/
+	color: #2b3f78;                                           /*设置网页字体颜色*/
+}
+.article {                                                      /*设置网页主体*/
+	width: 762px;                                               /*设置网页宽度*/
+	margin: 0px auto;                                           /*设置网页居中*/
+	background:#fff;	                                         /*设置网页背景*/
+}
+.top {
+	width: 702px;                                               /*设置网页宽度*/
+	height: 83px;	                                          /*设置网页高度*/
+	padding-left: 30px;                                        /*设置网页左边距*/
+	padding-right: 30px;                                       /*设置网页右边距*/
+	background: url("../images/xiaohui.jpg") no-repeat 30px center;	    /*设置网页背景*/
+}
+.top h1 {                                                      /*设置网页标题*/
+	margin: 0px 60px;                                          /*设置网页标题边距*/
+	padding: 25px 0px 0px;                                     /*设置网页标题边距*/
+	background-color: #fff;                                    /*设置网页标题背景*/
+	color:#2b3f78;                                             /*设置网页标题颜色*/
+	font-family:"华文行楷";                                         /*设置网页标题字体*/
+	font-size: 26px;                                           /*设置网页标题字体大小*/
+	font-weight: normal;                                       /*设置网页标题字体粗细*/
+}
+.header {
+	background: #fff url("../images/header.jpg") no-repeat center top;  /*设置网页头部背景*/
+	height: 225px;                                              /*设置网页头部高度*/
+	font-family: Arial, Helvetica, sans-serif;                /*设置网页头部字体*/
+	font-size: 12px;                                          /*设置网页头部字体大小*/
+	color: #2b3f78;                                           /*设置网页头部颜色*/
+}
+.header .menuitems {                                           /*设置网页头部菜单*/
+	padding: 12px 34px 30px 30px;                              /*设置网页头部菜单边距*/
+	text-align: right;                                         /*设置网页头部菜单对齐方式*/
+	font-weight:bold;                                          /*设置网页头部菜单字体粗细*/
+}
+.header ul {                                                   /*设置网页头部菜单*/
+	list-style-type: none;                                     /*设置网页头部菜单列表*/
+}
+.header li {                                                   /*设置网页头部菜单列表*/
+	padding: 0px 9px;                                          /*设置网页头部菜单列表边距*/
+	display: inline;                                           /*设置网页头部菜单列表*/
+}
+.header li a:link, .header li a:visited {                      /*设置网页头部菜单链接*/
+	color: #2b3f78;                                           /*设置网页头部菜单链接颜色*/
+	text-decoration: none;                                    /*设置网页头部菜单链接下划线*/
+}
+.header li a:hover, .header li a:active {                      /*设置网页头部菜单链接悬停*/
+	color: #F30;                                              /*设置网页头部菜单链接悬停颜色*/
+	text-decoration: underline;                               /*设置网页头部菜单链接悬停下划线*/
+}
+.section {                                                      /*设置网页正文*/
+	width: 762px;                                               /*设置网页正文宽度*/
+}
+.section .aside {                                               /*设置网页侧边栏*/
+	padding: 10px 8px 10px 25px;                               /*设置网页侧边栏边距*/
+	float: left;                                               /*设置网页侧边栏浮动*/
+	width: 225px;                                               /*设置网页侧边栏宽度*/
+}   
+.section .aside h2 {                                            /*设置网页侧边栏标题*/
+	font-size: 20px;                                            /*设置网页侧边栏标题字体大小*/
+}
+.section .aside ul {                                            /*设置网页侧边栏列表*/
+	padding-right:5px;                                         /*设置网页侧边栏列表边距*/
+	background: #fff;                                          /*设置网页侧边栏列表背景*/
+	font-size: 12px;                                           /*设置网页侧边栏列表字体大小*/
+	font-family: "宋体";                                       /*设置网页侧边栏列表字体*/
+	list-style-type: none;                                      /*设置网页侧边栏列表列表*/
+}
+.section .aside li {                                            /*设置网页侧边栏列表列表*/
+	margin: 7px 0px;                                           /*设置网页侧边栏列表列表边距*/
+	padding-left:30px;                                         /*设置网页侧边栏列表列表边距*/
+}
+.section .aside a:link, .section .aside a:visited {            /*设置网页侧边栏链接*/
+	color:#333;                                                /*设置网页侧边栏链接颜色*/
+	font-weight: normal;                                       /*设置网页侧边栏链接字体粗细*/
+	text-decoration: none;                                    /*设置网页侧边栏链接下划线*/
+}
+.section .aside a:hover, .section .aside a:active {
+	color: #333;    
+	font-weight: bold;                                        /*设置网页侧边栏链接悬停字体粗细*/
+	text-decoration: none;                                    /*设置网页侧边栏链接悬停下划线*/
+}
+.section .aside img{
+	margin-top:28px;}
+.section .main {
+	width: 470px;                                               /*设置网页正文宽度*/
+	padding: 15px 0px 10px 8px;                                /*设置网页正文边距*/
+	float: left;                                               /*设置网页正文浮动*/
+	margin-bottom: 20px;        	
+}
+.section .main h2 {
+	margin: 10px 0px;                                          /*设置网页正文标题边距*/
+	font-size: 18px;                                           /*设置网页正文标题字体大小*/
+	color: #555555;                                            /*设置网页正文标题颜色*/
+	font-weight: normal;                                       /*设置网页正文标题字体粗细*/
+}
+.section .main .info {
+	padding:5px;                                               /*设置网页正文信息边距*/
+}
+.section .main .info img {
+	margin-right:10px;                                         /*设置网页正文信息图片边距*/
+}
+.section .main .info p {
+	margin: 5px 0px;                                           /*设置网页正文信息边距*/
+	font-size:12px;                                            /*设置网页正文信息字体大小*/
+	line-height:1.5em;                                         /*设置网页正文信息行高*/
+	text-indent:2em;                                           /*设置网页正文信息首行缩进*/
+	text-align: justify;                                       /*设置网页正文信息对齐方式*/
+}
+.footer {
+	background:#fff;                                           /*设置网页底部背景*/
+	width: 728px;                                               /*设置网页底部宽度*/
+	height: 40px;                                              /*设置网页底部高度*/
+	padding-top: 10px;                                         /*设置网页底部边距*/
+	padding-left:34px;	                                     /*设置网页底部边距*/
+	font-family: Arial, Helvetica, sans-serif;                /*设置网页底部字体*/
+	font-size: 10px;                                           /*设置网页底部字体大小*/
+	color: #7e8a9a;                                            /*设置网页底部颜色*/
+	text-align:center;                                         /*设置网页底部对齐方式*/
+	border-top:1px solid #999;                                 /*设置网页底部边框*/
+	clear: both;                                               /*设置网页底部清除浮动*/
+}

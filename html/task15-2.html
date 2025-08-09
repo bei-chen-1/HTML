@@ -1,0 +1,194 @@
+<!-- 
+一、表单与input元素
+1、表单的组成
+(1)表单元素
+(2)表单域
+(3)提示信息
+
+
+2、表单元素（包含：表单功能，如文本输入框、密码输入框、单选按钮、复选框、提交按钮等）
+(1)input元素
+(2)textarea元素
+(3)select元素
+(4)button元素
+
+3、表单域(存放所有表单元素和提示信息的容器)
+(1)form元素
+(2)fieldset元素
+(3)legend元素
+
+4、提示信息（表单中的说明文字）
+(1)label元素
+(2)span元素
+(3)em元素
+(4)strong元素
+(5)small元素
+(6)i元素
+(7)b元素
+(8)u元素
+(9)s元素
+(10)del元素
+(11)ins元素
+(12)mark元素
+(13)sub元素
+
+5、创建表单
+（1）语法：
+<form action="url" method="get/post" name="表单名称">
+    表单元素
+</form>
+（2）属性：
+(1)action：表单提交地址
+(2)method：表单提交方式（get/post）
+(3)name：表单名称
+(4)autocomplete：自动完成（on/off）
+(5)novalidate：验证（on/off)
+
+6、创建表单域
+（1）语法：
+<fieldset>
+    表单域元素
+</fieldset>
+
+7、创建提示信息
+（1）语法：
+<label for="表单元素id">提示信息</label>
+
+8、创建表单元素
+（1）input元素
+（2）textarea元素
+（3）select元素
+（4）button元素
+
+
+二、intput元素及属性
+1、intput元素是表单中最常用的元素，用于采集用户信息
+（1）语法：
+<input type="表单类型" name="表单名称" value="表单值" placeholder="提示信息" maxlength="最大长度" required/>
+（2）属性：
+(1)type：表单类型（text/password/checkbox/radio/submit/reset/file/image）
+(2)name：表单名称
+(3)value：表单值
+(4)placeholder：提示信息
+(5)maxlength：最大长度
+(6)required：验证（on/off）
+(7)size：大小
+(8)readonly：只读（on/off）
+(9)disabled：禁用（on/off）
+(10)checked：选中（on/off）
+(11)maxlength：最大长度
+(12)autocomplete：自动完成（on/off）
+(13)autofocus：自动获取焦点（on/off）
+(14)form：表单名称
+(15)list：数据列表名称
+(16)multiple：多选（on/off）
+(17)pattern：正则表达式
+(18)placeholder：提示信息
+(19)required：验证（on/off）
+
+
+
+2、textarea元素
+（1）语法：
+<textarea name="表单名称" rows="行数" cols="列数" placeholder="提示信息" maxlength="最大长度" required/>
+（2）属性：
+(1)name：表单名称
+(2)rows：行数
+(3)cols：列数
+(4)placeholder：提示信息
+(5)maxlength：最大长度
+(6)required：验证（on/off）
+
+
+3、select元素
+（1）语法：
+<select name="表单名称">
+    <option value="选项值">选项名称</option>
+</select>
+（2）属性：
+(1)name：表单名称
+
+
+4、button元素
+（1）语法：
+<button type="button">按钮名称</button>
+（2）属性：
+(1)type：按钮类型（button/reset/submit）
+
+
+5、创建表单域
+（1）语法：
+<fieldset>
+    表单域元素
+</fieldset>
+（2）属性：
+(1)name：表单名称
+6、创建提示信息
+（1）语法：
+<label for="表单元素id">提示信息</label>
+
+
+7、创建表单元素
+（1）input元素
+（2）textarea元素
+（3）select元素 
+（4）button元素
+
+
+8、创建表单功能
+（1）语法：
+<input type="表单类型" name="表单名称" value="表单值" placeholder="提示信息" maxlength="最大长度" required/>
+（2）属性：
+(1)type：表单类型（text/password/checkbox/radio/submit/reset/file/image）
+(2)name：表单名称
+(3)value：表单值
+(4)placeholder：提示信息
+(5)maxlength：最大长度
+
+-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>登录页面</title>
+        <link rel="stylesheet" type="text/css" href="">
+    </head>
+    <body>
+        <div id="login">
+            <form action="#" method="post" name="loginform">
+                <div class="liginFunc">
+                    <span class="loginFuncApp">二维码登录</span>
+                    <span class="loginFuncNormal">邮箱账号登录</span>
+                </div> 
+                <input type="text" name="username" placeholder="邮箱账号或手机号" class="identity">
+                <input type="password" name="password" placeholder="密码" class="password">
+                <p class="info">
+                    <input type="checkbox" class="checkbox">
+                    <span>十天内免登录</span>
+                    <span class="help">
+                        <a href="#">忘记密码</a>
+                    </span>
+                </p>
+                <input type="submit" value="登录" class="submit"><br>
+                <input type="submit" value="注册" class="submit"><br>
+                <input type="text" value="单行文本输入框"><br>
+                <input type="password" value="密码输入框"><br>
+                <input type="tradio" value="单选按钮"><br>
+                <input type="checkbox" value="复选框"><br>
+                <input type="button" value="普通按钮"><br>
+                <input type="submit" value="提交按钮"><br>
+                <input type="reset" value="重置按钮"><br>
+                <input type="image" value="图像提交按钮"><br>
+                <input type="hidden" value="隐藏域"><br>
+                <input type="file" value="文件域"><br>
+                <input type="email" value="邮件输入域"><br>
+                <input type="url" value="URL地址域"><br>
+                <input type="number" value="数值域"><br>
+                <input type="range" value="有范围的数值域"><br>
+                <input type="datetime" value="日期时间域"><br>
+                <input type="search" value="搜索域"><br>
+                <input type="color" value="颜色输入域"><br>
+                <input type="tel" value="电话号码输入域"><br>
+            </form>
+        </div>
+    </body>
+</html>

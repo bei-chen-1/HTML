@@ -1,0 +1,62 @@
+<!---
+后代选择器的格式：
+        将外层的标记写在前面，内层的标记写在后面，中间用空格隔开
+
+例如：
+<h1>热列庆祝<span>第三十届</span>牡丹文化节召开</h1>
+最外层是<h1>标签,里面嵌套的是<span>标签，<span>是h1的后代，可用选择器h1 span来选择
+-->
+<!doctype html> 
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>后代选择器的使用</title>
+        <style type="text/css">
+        span {
+            text-decoration: underline;
+        }
+        h2 span {
+            color: #F00;
+        }
+        h3 span {
+            color: #00F;
+        }
+        .uu li ul li {
+            font-weight: bold;
+            color: #00F;
+        }
+        body h1{
+            color: #741ce6;
+        }
+        h4 span {
+            color: #00F;
+        }
+        html body h1 {
+            color: #d5bcf5;
+        }
+        *{
+            margin: 0%;
+            padding: 0%;
+            background-color: rgb(112, 239, 248);
+        }
+        </style>
+    </head>
+    <body>
+        <h1>牡丹文化节</h1>
+        <h2>热烈祝贺<span>第三十届</span>牡丹文化节召开</h2>
+        <h3><span>牡丹花</span>分三类十二型</h3>
+        <h4><span>牡丹花</span></h4>
+        <ol class="uu">                                                    <!--有序列表-->
+            <li>单瓣类                                                    <!--列表项-->                                                                      
+                <ul>                                                      <!--子列表-->
+                <li>黄花魁</li>
+                <li>泼墨紫</li>
+                <li>凤丹</li>
+                <li>盘中取果</li>
+                </ul>
+            </li>
+            <li>重瓣类</li>
+            <li>重台类</li>
+        </ol>
+    </body>
+</html>

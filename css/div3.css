@@ -1,0 +1,69 @@
+@charset "utf-8";                                                   /*声明编码*/
+/* CSS Document */
+*{          
+	border: 0px;                                             /*去掉默认的边距*/
+	margin: 0px;                                             /*去掉默认的边距*/
+	padding: 0px;                                            /*去掉默认的边距*/
+}
+.wrap{
+    width: 1190px;
+    height: 300px;
+    margin: 0px auto;
+}
+.nav{
+    height: 60px;
+    width: 100%;
+    position: relative;
+}
+.nav ul li{
+    list-style-type:none;
+    display: inline-block;
+    width: 120px;
+    line-height: 60px;
+    text-align: center;
+}
+.nav ul li a{
+    text-decoration: none;
+    color: #999;
+    font-size: 18px;
+}
+.nav ul li a:hover{
+    color: #f90;
+    text-decoration: underline;
+}
+.nav .icon{
+    position: absolute;       /*设置图标绝对定位*/
+    top: -5px;
+    right: 28%;
+}
+.leftcontent{
+    width: 890px;
+    height: 300px;
+    background:url(../images/medf2.jpg);
+    float: left;
+}
+.rightcontent{
+    width: 276px;
+    height: 298px;
+    margin-left: 20px;
+    float: left;
+    border: 1px solid #ccc;
+}
+.rightcontent h3{
+    height: 44px;
+    line-height: 36px;
+    font-size: 18px;
+    color: #fff;
+    margin-top: 10px;
+    margin-left: -6px;
+    padding-left: 19px;
+    background:url(../images/titleBg-fH2.png) left top no-repeat;
+    font-weight: normal;
+}
+.rightcontent{
+    font-size: 14px;
+    color: #666;
+    line-height: 18px;
+    text-align: justify;
+    padding: 1px;
+}

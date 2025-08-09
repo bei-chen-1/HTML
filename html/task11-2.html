@@ -1,0 +1,42 @@
+<!--
+1、在盒子模型中，当内容超过盒子的大小时，就会发生溢出，我们可以对超出的内容惊进行overflow属性进行控制。
+2、规则选择器{overflow:属性;}
+3、属性值：
+    1、visible：默认值，内容超出盒子，会显示超出的内容。
+    2、hidden：内容超出盒子，会隐藏超出的内容。
+    3、scroll：内容超出盒子，会显示滚动条。
+    4、auto：内容超出盒子，会显示滚动条，但是滚动条只有在内容超出盒子时才会显示。
+4、overflow属性的兼容性：
+    1、IE：overflow:auto;  IE6、IE7、IE8不支持overflow:hidden;  IE6、IE7、IE8不支持overflow:scroll;
+    2、Firefox：overflow:auto;  Firefox不支持overflow:hidden;  Firefox不支持overflow:scroll;
+    3、Chrome：overflow:auto;  Chrome不支持overflow:hidden;  Chrome不支持overflow:scroll;
+    4、Opera：overflow:auto;  Opera不支持overflow:hidden;  Opera不支持overflow:scroll;
+    5、Safari：overflow:auto;  Safari不支持overflow:hidden;  Safari不支持overflow:scroll;
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>overflow属性</title>
+        <style type="text/css">
+            #news{
+                width:300px;
+                height:200px;
+                border:2px solid #F00;
+                /* overflow:visible;   默认值 */
+                /* overflow: hidden;   溢出内容不可见       */
+                /* overflow: scroll;      溢出内容显示滚动条 */
+                overflow: auto;     /*根据实际情况进行调整，没超出就正常显示，否则出现滚动条*/
+            }
+        </style>    
+    </head>
+    <body>
+        <div id="news">
+            <p>在盒子模型中，当盒子模型中的内容超出盒子的大小事就会发生溢出。我们可以对超出的内容惊醒overflow属性设置，他有四个值</p>
+            <p>Visible:默认值，内容显示在盒子框外。</p>
+            <p>Hidden:将超出的部分隐藏</p>
+            <p>Scroll:始终出现滚动条</p>
+            <p>Auto:根据实际情况进行调整，没超出就正常显示，否则出现滚动条</p>        
+        </div>
+    </body>
+</html>

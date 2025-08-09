@@ -1,0 +1,84 @@
+<!-- javascript事件及事件驱动
+1、javascript事件及事件驱动
+	事件：用户对网页元素进行操作所触发的动作
+    事件处理程序：对事件进行处理的函数
+    事件处理程序与事件对象结合使用
+2、事件驱动
+	事件驱动：事件处理程序与事件对象结合使用，从而实现事件驱动
+    事件处理程序：对事件进行处理的函数
+3.鼠标事件
+    onmouseover：鼠标移入事件
+    onmouseout：鼠标移出事件
+    onclick：鼠标单击事件
+    onmousedown：鼠标按下事件
+    onmouseup：鼠标弹起事件
+    ondblclick：鼠标双击事件
+    onmousemove：鼠标移动事件
+    oncontextmenu：鼠标右击事件
+    onmousewheel：鼠标滚轮事件
+    onselectstart：鼠标选中事件
+    ondragstart：鼠标拖拽开始事件
+    ondrag：鼠标拖拽事件
+    ondragend：鼠标拖拽结束事件
+    ondragenter：鼠标进入拖拽区域事件
+    ondragover：鼠标在拖拽区域移动事件
+    ondragleave：鼠标离开拖拽区域事件
+    ondrop：鼠标释放事件
+    onkeydown：键盘按下事件
+    onkeyup：键盘弹起事件
+    onkeypress：键盘按下并弹起事件
+    onfocus：获得焦点事件
+    onblur：失去焦点事件
+    onresize：窗口大小改变事件
+    onload：页面加载事件
+    onunload：页面卸载事件
+    onsubmit：表单提交事件
+    onreset：表单重置事件
+    onchange：表单内容改变事件
+    onselect：文本框内容被选中事件
+    onscroll：滚动条滚动事件
+    onerror：加载文档或图像时发生错误事件
+    onabort：用户停止下载文档时触发
+    onbeforeunload：用户离开当前页面时触发
+    oncontextmenu：用户右击鼠标时触发
+    onhelp：用户按下F1键时触发
+    onmessage：用户接收到信息时触发
+    ononline：用户进入在线状态时触发
+    onoffline：用户进入离线状态时触发
+    onresize：用户调整浏览器窗口大小时触发
+    onselectstart：用户开始选择文本时触发
+    onstorage：用户改变浏览器存储数据时触发
+    onunload：用户离开当前页面时触发
+    onload：用户加载当前页面时触发
+    onbeforeunload：用户离开当前页面时触发
+    onerror：用户在加载当前页面时发生错误时触发
+    onabort：用户停止加载当前页面时触发
+    onblur：用户离开当前页面时触发
+    onfocus：用户进入当前页面时触发
+    onresize：用户调整浏览器窗口大小时触发
+    onscroll：用户滚动当前页面时触发
+    onselect：用户选择当前页面时触发
+    onchange：用户改变当前页面时触发
+    onsubmit：用户提交当前页面时触发
+-->
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>事件及事件驱动</title>
+        <script>
+            function changetext(id)
+            {
+            id.innerHTML="鼠标未移开！";//innerHTML属性用于设置或返回指定标签之间的HTML内容。
+            }
+            function resettext(id)
+            {
+            id.innerHTML="鼠标已移开！";
+            }
+        </script>
+    </head>
+
+    <body>
+        <h1 onmouseover="changetext(this)" onmouseout="resettext(this)">鼠标已移开！</h1>
+    </body>
+</html>

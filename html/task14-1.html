@@ -1,0 +1,70 @@
+<!-- 
+一、transition语法规则
+transition:property duration timing-function delay; 
+
+二、transition-property属性（指定应用过渡效果）
+transition-property: none | all | property;
+
+1、none：不指定过渡效果
+2、all：指定所有属性应用过渡效果
+3、property：指定应用过渡效果的属性名，多个属性名之间用逗号隔开
+    
+三、transition-duration属性（定义过渡效果需要花费的时间）
+transition-duration: time;
+transition-duration: time, time, time;
+
+1、time：指定过渡效果花费的时间，单位为秒或毫秒
+    
+四、transition-timing-function属性（指定过渡效果的时间曲线）
+transition-timing-function: linear | ease | ease-in | ease-out | ease-in-out | cubic-bezier(n,n,n,n);
+
+1、linear：线性过渡，等同于贝塞尔曲线(0.0, 0.0, 1.0, 1.0)
+2、ease：平滑过渡，等同于贝塞尔曲线(0.25, 0.1, 0.25, 1.0)
+3、ease-in：由慢到快，等同于贝塞尔曲线(0.42, 0, 1.0, 1.0)
+4、ease-out：由快到慢，等同于贝塞尔曲线(0, 0, 0.58, 1.0)
+5、ease-in-out：由慢到快再到慢，等同于贝塞尔曲线(0.42, 0, 0.58, 1.0)
+6、cubic-bezier(n,n,n,n)：自定义贝塞尔曲线，4个数值需在[0, 1]区间内
+    
+五、transition-delay属性（定义过渡效果开始前的时间）
+transition-delay: time;
+transition-delay: time, time, time;
+
+2、time：指定过渡效果开始前的时间，单位为秒或毫秒
+    
+六、transition简写属性
+transition: property duration timing-function delay;
+transition: property duration timing-function;
+transition: property;
+transition: all 1s ease 2s; /*transition属性写在最终状态的样式中*/
+
+七、transition属性的兼容性处理
+transition: property duration timing-function delay;
+transition: property duration timing-function;
+transition: property;
+
+-->
+
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>过渡属性</title>
+        <style type="text/css">
+        .box{
+            width:60px;
+            height:60px;
+            border:70px solid #0F0;
+            transition:3s;  /*transition属性写在初始状态的样式中*/
+            }
+        .box:hover{
+            width:500px;
+            height:500px;
+            border-radius:50%;
+            border-color:#F00;}
+        </style>
+    </head>
+
+    <body>
+        <div class="box"></div>
+    </body>
+</html>
